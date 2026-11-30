@@ -10,5 +10,14 @@
 
 - Limitations: due to computational limitations of the hardware, deep combinatorial problems exploded in work-time or became unfeasible; additionally, due to a limitation of long-term storage or memory there was no learning feedback-loop enabled to generate new rulesets, relying instead on hard-coded deterministic methods.
 
+--Expert Systems -> AI Winters--
 
-- 
+- Years: ~1965 - ~1985 (Stanford Experiments - Cyc Criticisms)
+
+- Examples: Stanford HPP ~1965;  XCON System ~1980; Cyc Project ~1984; 
+
+- Businesses adopted early versions of Expert Systems in hopes that they would consistently make mid-level managerial operations cheaper and quicker across a wider basis than competitive human managers.
+
+- Limitations: The early Expert Systems failed due to two critical main factors, The Knowledge Acquisition Bottleneck and Systemic Brittleness. The bottleneck was due mainly to the lack of abundant expert testimony for rules dictation as well as the ephemeral nature of such rule-knowledge causing the creation of the rulesets difficult. The brittleness was characterized by an over-promising of the functionality of such Expert Systems, the limitations of the rulesets under unexpected edge-cases and their maintenance and the hardware limitations of the time. 
+
+- These limiting factors led to an AI Winter, or rather, a period of mistrust in AI Systems and a lack of interest or funding in furthering the field. 
